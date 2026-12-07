@@ -10,6 +10,13 @@
   <img src="https://img.shields.io/badge/location-Morelia%2C%20Mexico-0E7490?style=flat-square" alt="Location" />
 </p>
 
+<p align="center">
+  <a href="https://angelmisaelpelayo.github.io"><b>Portfolio</b></a> ·
+  <a href="https://app.tecnoenfoque.com/">Play Brain Tiles</a> ·
+  <a href="https://app.tecnoenfoque.com/gym/">Math Gym</a> ·
+  <a href="https://www.youtube.com/@matemagicas115">YouTube</a>
+</p>
+
 I work on problems that sit between combinatorics and number theory, and I like to back the proofs with exact solvers and reproducible experiments.
 
 ### Research
